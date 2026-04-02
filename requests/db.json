@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "gus",
+      "name": "Gustavo"
+    },
+    {
+      "id": "hele",
+      "name": "Helena"
+    },
+    {
+      "id": "ton1",
+      "name": "antonio"
+    }
+  ],
+  "posts": []
+}
